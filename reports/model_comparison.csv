@@ -1,0 +1,3 @@
+name,accuracy,precision,recall,f1,pr_auc,roc_auc,n_test,n_fraud,cv_precision,cv_recall,cv_f1,bootstrap_recall_ci95,bootstrap_precision_ci95,is_best
+DecisionTree,0.99968,0.8042,0.9976,0.8905,0.9348,0.9989,1272524,1643,0.9974,0.9968,0.9971,,,
+RandomForest,0.99983,0.8831,0.9976,0.9368,0.9986,0.9998,1272524,1643,0.9992,0.9966,0.9979,"[0.9951, 0.9994]","[0.8675, 0.8977]",True

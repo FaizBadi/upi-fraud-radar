@@ -1,0 +1,64 @@
+{
+  "best_model": "RandomForest",
+  "selection_method": "highest recall @ precision >= 0.80 (ties: precision, then F1)",
+  "evaluation_set": "full natural held-out test set (stratified 20 %)",
+  "models": {
+    "DecisionTree": {
+      "name": "DecisionTree",
+      "accuracy": 0.99968,
+      "precision": 0.8042,
+      "recall": 0.9976,
+      "f1": 0.8905,
+      "pr_auc": 0.9348,
+      "roc_auc": 0.9989,
+      "confusion_matrix": [
+        [
+          1270482,
+          399
+        ],
+        [
+          4,
+          1639
+        ]
+      ],
+      "n_test": 1272524,
+      "n_fraud": 1643,
+      "cv_precision": 0.9974,
+      "cv_recall": 0.9968,
+      "cv_f1": 0.9971
+    },
+    "RandomForest": {
+      "name": "RandomForest",
+      "accuracy": 0.99983,
+      "precision": 0.8831,
+      "recall": 0.9976,
+      "f1": 0.9368,
+      "pr_auc": 0.9986,
+      "roc_auc": 0.9998,
+      "confusion_matrix": [
+        [
+          1270664,
+          217
+        ],
+        [
+          4,
+          1639
+        ]
+      ],
+      "n_test": 1272524,
+      "n_fraud": 1643,
+      "cv_precision": 0.9992,
+      "cv_recall": 0.9966,
+      "cv_f1": 0.9979,
+      "bootstrap_recall_ci95": [
+        0.9951,
+        0.9994
+      ],
+      "bootstrap_precision_ci95": [
+        0.8675,
+        0.8977
+      ],
+      "is_best": true
+    }
+  }
+}
